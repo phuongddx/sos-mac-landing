@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Node tooling (html-validate & friends, when run locally)
+node_modules/
+package-lock.json
+
+# Local CI output
+_site/
+tmp/
