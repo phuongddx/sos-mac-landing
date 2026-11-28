@@ -18,13 +18,13 @@
   <div class="wrap nav-in">
     <a class="brand" href="../" aria-label="SOS Mac home"><img src="../assets/app-icon.png" alt="" width="30" height="30"><span>SOS Mac</span></a>
     <nav class="links" aria-label="Main">
-      <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+      <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
     </nav>
     <a class="btn btn-primary btn-sm nav-cta" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
   </div>
   <div class="mobile-menu" id="mobile-menu" hidden>
-    <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
     <a class="btn btn-primary" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
   </div>
 </header>
@@ -50,6 +50,8 @@
           <details><summary>Is deleting safe? Can I undo it?</summary><p>Yes. Every local deletion goes to the Trash — never a permanent delete. To undo, open the Trash in Finder, right-click the file and choose Put Back. Protection findings are quarantined to a folder inside Application Support and can be restored from the app's Quarantine panel.</p></details>
           <details><summary>How do updates work?</summary><p>Every release is published on GitHub with a signed, Sparkle-compatible appcast. The Updater tool reads that feed when you press Check and shows apps with newer versions. It never installs anything on its own; you download the new release yourself.</p></details>
           <details><summary>How do I uninstall SOS Mac?</summary><p>Drag SOS Mac from Applications to the Trash. Its settings and quarantine data live in <code>~/Library/Application Support/com.nextlabs.sosmac</code> — delete that folder too if you want everything gone. If you used the Performance system actions, a small helper daemon also remains registered with macOS; it does nothing on its own, and support can give you removal steps.</p></details>
+          <details><summary>How do I get a refund?</summary><p>Pro bought from the SOS Mac website comes with a 30-day money-back guarantee. Email support within 30 days of your purchase with your order receipt, and you get a full refund. Purchases made through the Mac App Store are refunded by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+          <details><summary>How many Macs can I use Pro on?</summary><p>Pro Lifetime ($29.99, one-time) works on up to 3 Macs. Scanning is free on any Mac, with no limits.</p></details>
           <details><summary>Is Protection an antivirus?</summary><p>No. It is a malware scan you start: it hashes files in six locations and checks them against known signatures and YARA rules, entirely offline. It does not watch your Mac in real time.</p></details>
           <details><summary>Something scanned slower than expected, or a location was skipped.</summary><p>That is usually Full Disk Access, or a folder macOS or another app locked. The tool names every location it could not read in its results, so nothing fails silently. If it still looks wrong, email us the message it showed.</p></details>
         </div>

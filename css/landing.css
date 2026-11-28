@@ -191,6 +191,21 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em}
 .spec dt{color:var(--ink3)}.spec dd{color:var(--ink);font-variant-numeric:tabular-nums}
 .spec code{font-family:var(--mono);font-size:13px}
 
+/* ---- pricing ---- */
+.price-sec{background:radial-gradient(45% 55% at 50% 60%,rgba(99,102,241,.14),transparent 70%)}
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch;max-width:1080px;margin-inline:auto}
+.plan{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));border:1px solid var(--line);border-radius:var(--r-xl);padding:30px 28px 28px}
+.plan-main{background:linear-gradient(180deg,rgba(99,102,241,.16),rgba(15,21,40,.85) 60%);border-color:rgba(129,140,248,.55);box-shadow:0 24px 60px -28px rgba(79,70,229,.8)}
+.plan-tag{position:absolute;top:-13px;left:28px;height:26px;padding:0 12px;border-radius:13px;display:inline-flex;align-items:center;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:linear-gradient(180deg,#6D72F6,#4F46E5)}
+.plan h3{font-size:20px}
+.plan-price{display:flex;align-items:baseline;gap:10px;margin-top:18px;font-variant-numeric:tabular-nums}
+.plan-price b{font-family:var(--display);font-size:clamp(40px,3.6vw,52px);font-weight:700;letter-spacing:-.03em;line-height:1}
+.plan-price span{color:var(--ink3);font-size:15px}
+.plan-note{color:var(--ink2);font-size:15px;margin-top:10px}
+.plan .ticks{margin-top:22px;margin-bottom:28px;flex:1;align-content:start}
+.plan .btn{width:100%}
+.center-fine{text-align:center;margin-top:28px}
+
 /* ---- faq ---- */
 .faq-icon{width:72px;height:72px;margin-bottom:22px;filter:drop-shadow(0 14px 24px rgba(51,112,238,.4))}
 .faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
@@ -233,6 +248,7 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em}
 }
 @media (max-width:900px){
   .links,.nav-cta{display:none}.menu-btn{display:flex}
+  .price-grid{grid-template-columns:1fr;max-width:520px;gap:24px}
   .hero-grid,.split-grid,.rev .split-grid,.dl-grid,.faq-grid{grid-template-columns:1fr}
   .rev .split-copy{order:0}
   .hero{min-height:auto}
