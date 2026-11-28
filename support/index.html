@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — SOS Mac</title>
+<meta name="description" content="Installing, Full Disk Access, safe deleting, updates and uninstalling SOS Mac — plus how to reach us.">
+<meta name="theme-color" content="#070A14">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../css/app-ui.css">
+<link rel="stylesheet" href="../css/landing.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="../" aria-label="SOS Mac home"><img src="../assets/app-icon.png" alt="" width="30" height="30"><span>SOS Mac</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    <a class="btn btn-primary" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sec">
+    <div class="wrap">
+      <div class="page-head">
+        <p class="kicker" style="--k:#2DD4BF"><span class="dot"></span>Support</p>
+        <h1>Questions, answered before you download.</h1>
+        <p class="lead sm">Everything here describes what the app really does. For anything else, email us or open an issue on GitHub.</p>
+      </div>
+      <div class="faq-grid">
+        <div class="sec-head faq-head">
+          <h2>Still stuck?</h2>
+          <p class="lead sm">Email <span class="ph" data-placeholder="email">support@[PLACEHOLDER]</span> with your macOS version and what you tried. Bugs and feature requests can also go straight to <a href="https://github.com/phuongddx/sos-mac/issues">GitHub Issues</a>.</p>
+          <div class="actions"><a class="btn btn-primary btn-lg" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a></div>
+        </div>
+        <div class="faq">
+          <details open><summary>How do I install SOS Mac?</summary><p>Open the downloaded disk image and drag SOS Mac into your Applications folder, then launch it from there. The first launch may ask macOS to confirm opening a download from the internet; the release is Developer ID signed and notarized, so Gatekeeper can verify it.</p></details>
+          <details><summary>Which Macs does it run on?</summary><p>Macs with Apple Silicon (M-series chips) running macOS 14 Sonoma or later. Intel Macs are not supported.</p></details>
+          <details><summary>Why does it ask for Full Disk Access?</summary><p>Some caches and duplicate files sit in folders macOS protects. Without access, SOS Mac skips them and tells you which locations it could not read. To grant it, open System Settings › Privacy &amp; Security › Full Disk Access and enable SOS Mac, then relaunch the app.</p></details>
+          <details><summary>Is deleting safe? Can I undo it?</summary><p>Yes. Every local deletion goes to the Trash — never a permanent delete. To undo, open the Trash in Finder, right-click the file and choose Put Back. Protection findings are quarantined to a folder inside Application Support and can be restored from the app's Quarantine panel.</p></details>
+          <details><summary>How do updates work?</summary><p>Every release is published on GitHub with a signed, Sparkle-compatible appcast. The Updater tool reads that feed when you press Check and shows apps with newer versions. It never installs anything on its own; you download the new release yourself.</p></details>
+          <details><summary>How do I uninstall SOS Mac?</summary><p>Drag SOS Mac from Applications to the Trash. Its settings and quarantine data live in <code>~/Library/Application Support/com.nextlabs.sosmac</code> — delete that folder too if you want everything gone. If you used the Performance system actions, a small helper daemon also remains registered with macOS; it does nothing on its own, and support can give you removal steps.</p></details>
+          <details><summary>How do I get a refund?</summary><p>Pro bought from the SOS Mac website comes with a 30-day money-back guarantee. Email support within 30 days of your purchase with your order receipt, and you get a full refund. Purchases made through the Mac App Store are refunded by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+          <details><summary>How many Macs can I use Pro on?</summary><p>Pro Lifetime ($29.99, one-time) works on up to 3 Macs. Scanning is free on any Mac, with no limits.</p></details>
+          <details><summary>Is Protection an antivirus?</summary><p>No. It is a malware scan you start: it hashes files in six locations and checks them against known signatures and YARA rules, entirely offline. It does not watch your Mac in real time.</p></details>
+          <details><summary>Something scanned slower than expected, or a location was skipped.</summary><p>That is usually Full Disk Access, or a folder macOS or another app locked. The tool names every location it could not read in its results, so nothing fails silently. If it still looks wrong, email us the message it showed.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="../"><img src="../assets/app-icon.png" alt="" width="26" height="26"><span>SOS Mac</span></a>
+    <nav aria-label="Footer"><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a><a href="https://github.com/phuongddx/sos-mac">GitHub</a><a href="../privacy/">Privacy</a><a href="./">Support</a></nav>
+  </div>
+  <div class="wrap"><p class="tm">Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries. SOS Mac is not affiliated with or endorsed by Apple Inc.</p></div>
+</footer>
+
+<script src="../js/app-ui.js"></script>
+<script src="../js/landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOS Mac — a careful cleaner for your Mac</title>
+<meta name="description" content="SOS Mac clears caches and old logs, finds duplicate files, removes apps with their leftovers and checks for known malware. You review everything first, and every file goes to the Trash.">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="software">
+<meta name="theme-color" content="#070A14">
+<meta property="og:title" content="SOS Mac — a careful cleaner for your Mac">
+<meta property="og:description" content="Free up space and check for known malware. Nothing moves until you approve it.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/app-ui.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+<!--
+  SOS Mac landing · "Midnight Glass Aurora" — the app's own Palette C (indigo on midnight navy) with one hue per module.
+  Distribution: Developer ID DMG on GitHub Releases. No App Store badge, no Apple logo, no device bezel.
+  PLACEHOLDER values are marked with class .ph and data-placeholder.
+-->
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="SOS Mac home"><img src="assets/app-icon.png" alt="" width="30" height="30"><span>SOS Mac</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#features">Features</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#features">Features</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    <a class="btn btn-primary" href="#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1 · HERO -->
+  <section class="hero" data-enter>
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span>Mac cleaner for macOS 14 and later</p>
+        <h1>Your Mac, lighter and&nbsp;safer.</h1>
+        <p class="lead">SOS Mac clears caches and old logs, finds duplicate files, removes apps with their leftovers and checks for known malware. You see every item before it moves, and everything goes to the Trash.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/phuongddx/sos-mac">View on GitHub</a>
+        </div>
+        <p class="fine">Apple Silicon · macOS 14 Sonoma or later · Free to scan · Pro from $19.99/year</p>
+      </div>
+      <div class="hero-visual">
+        <div class="appframe" data-ui="hero" aria-label="SOS Mac Smart Care finding 5.54 GB of junk and duplicate files on a sample disk" role="img"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <h2 class="vh">How SOS Mac is distributed</h2>
+      <ul class="trust">
+        <li>Notarized by Apple</li>
+        <li>Developer ID signed</li>
+        <li>Signed update feed (Sparkle appcast)</li>
+        <li><a href="https://github.com/phuongddx/sos-mac/releases">Open changelog <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 · FEATURES (bento) -->
+  <section id="features" class="sec">
+    <div class="wrap">
+      <div class="sec-head split-head">
+        <div><h2>Nine cleaning tools. You decide what goes.</h2></div>
+        <p class="lead sm">Each tool scans first and shows its findings. Safe items come pre-selected, anything risky waits for you, and nothing is deleted outright.</p>
+      </div>
+      <div class="bento">
+        <article class="tile-card t-junk" style="--hue:#6366F1">
+          <header><span class="mod-ico" data-glyph="trash"></span><h3>Junk &amp; Cache</h3></header>
+          <p>Caches and old logs from four places, sorted by size.</p>
+          <div class="frag">
+            <div class="big-num"><span data-count="3.03" data-dec="2">3.03</span> GB <small>found</small></div>
+            <ul class="rows">
+              <li><span class="cb on"></span>User App Caches<b>1.6 GB</b></li>
+              <li><span class="cb mixed"></span>User Logs<b>89.8 MB</b></li>
+              <li><span class="cb on"></span>App Support Caches<b>1 GB</b></li>
+              <li><span class="cb"></span>System Caches <em>needs approval</em><b>331.6 MB</b></li>
+            </ul>
+            <p class="frag-foot"><span><b>2.68 GB</b> selected · safe files only</span><span class="mini-btn">Clean</span></p>
+          </div>
+        </article>
+        <article class="tile-card t-dup" style="--hue:#3B82F6">
+          <header><span class="mod-ico" data-glyph="docs"></span><h3>Duplicate Finder</h3></header>
+          <p>Exact copies and similar images. The newest copy is always kept.</p>
+          <div class="frag">
+            <ul class="rows">
+              <li><span class="cb" style="opacity:.4"></span><span class="fn">onboarding-walkthrough.mov</span><i class="keep">Keep</i><b>1.24 GB</b></li>
+              <li><span class="cb on"></span><span class="fn">onboarding-walkthrough.mov</span><b>1.24 GB</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="tile-card t-lens" style="--hue:#E879F9">
+          <header><span class="mod-ico ink" data-glyph="grid"></span><h3>Space Lens</h3></header>
+          <p>A map of your disk. Area is size.</p>
+          <div class="frag treemap" aria-hidden="true">
+            <i style="grid-area:a;background:#47399C">Library</i><i style="grid-area:b;background:#3D3F95">Documents</i><i style="grid-area:c;background:#34509C">Movies</i><i style="grid-area:d;background:#2E5B8F">Pictures</i><i style="grid-area:e;background:#45528E;box-shadow:inset 0 0 0 2px #C4B5FD">Downloads</i>
+          </div>
+        </article>
+        <article class="tile-card t-perf" style="--hue:#2DD4BF">
+          <header><span class="mod-ico ink" data-glyph="gauge"></span><h3>Performance</h3></header>
+          <p>Live CPU, memory, disk and thermal state. Free up RAM and flush DNS in one click.</p>
+          <div class="frag meters">
+            <div><span>CPU</span><b><span data-count="23">23</span>%</b><i style="--w:23%"></i></div>
+            <div><span>Memory</span><b><span data-count="70">70</span>%</b><i style="--w:70%"></i></div>
+          </div>
+        </article>
+        <article class="tile-card t-cloud" style="--hue:#38BDF8">
+          <header><span class="mod-ico ink" data-glyph="cloud"></span><h3>Cloud Cleanup</h3></header>
+          <p>Duplicates in iCloud Drive, Google Drive, Dropbox and OneDrive folders.</p>
+        </article>
+        <article class="tile-card t-upd" style="--hue:#FBBF24">
+          <header><span class="mod-ico ink" data-glyph="refresh"></span><h3>Updater</h3></header>
+          <p>See which of your apps have updates waiting.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · PROTECTION -->
+  <section id="protection" class="sec split">
+    <div class="wrap split-grid">
+      <div class="split-copy">
+        <p class="kicker" style="--k:#22D3EE"><span class="dot"></span>Protection</p>
+        <h2>A malware check that stays on your Mac.</h2>
+        <p class="lead sm">When you run a scan, SOS Mac compares your files against known malware signatures, using file hashes and YARA rules. It tells you plainly what it is: a scan you start, not real-time antivirus.</p>
+        <ul class="ticks">
+          <li><b>Nothing is selected for you.</b> You review each finding first.</li>
+          <li><b>Quarantine is reversible.</b> Restore puts a file back where it was.</li>
+          <li><b>Every detail shown:</b> detection, identifier hash, path and size.</li>
+        </ul>
+      </div>
+      <div class="appframe" data-ui="protection" role="img" aria-label="Protection results: 1 known threat found in 19,388 files, nothing selected"></div>
+    </div>
+  </section>
+
+  <!-- 4 · UNINSTALLER -->
+  <section id="uninstaller" class="sec split rev">
+    <div class="wrap split-grid">
+      <div class="split-copy">
+        <p class="kicker" style="--k:#FB923C"><span class="dot"></span>Uninstaller</p>
+        <h2>Uninstaller removes the app and its leftovers.</h2>
+        <p class="lead sm">Dragging an app to the Trash leaves its preferences, caches, logs and saved state in your Library. SOS Mac lists every one of them next to the app, with its path, so you can keep what you still want.</p>
+        <ul class="ticks">
+          <li><b>Preferences, caches, logs, support files</b> found by the app’s identifier.</li>
+          <li><b>Uncheck to keep</b> any item before it moves.</li>
+          <li><b>Everything goes to the Trash,</b> so Put Back still works.</li>
+        </ul>
+      </div>
+      <div class="appframe" data-ui="uninstaller" role="img" aria-label="Uninstaller review: Example IDE and 5 leftover items, at least 11.82 GB"></div>
+    </div>
+  </section>
+
+  <!-- 5 · MENU BAR (dealt moment: popover opens when the section is in view) -->
+  <section id="menubar" class="sec mb-sec">
+    <div class="wrap">
+      <div class="sec-head center">
+        <h2>CPU and memory, one click from the menu&nbsp;bar.</h2>
+        <p class="lead sm">The widget updates every two seconds and opens the full app when you need it.</p>
+      </div>
+      <div class="mb-stage" aria-label="SOS Mac menu bar widget showing CPU 23% and memory 70%" role="img">
+        <div class="menubar">
+          <span class="mi" data-glyph="search"></span><span class="mi" data-glyph="wifi"></span><span class="mi" data-glyph="battery"></span>
+          <span class="mi on cpu"><span data-glyph="gauge"></span>CPU 23%</span><span class="mi">Fri Nov 28&nbsp; 9:41 AM</span>
+        </div>
+        <div class="appframe mb-win" data-ui="perf" aria-hidden="true"></div>
+        <div class="pop-wrap" data-ui="popover"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · WHY TRUST IT -->
+  <section id="security" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Signed, notarized and checked on every update.</h2>
+      </div>
+      <div class="trust-grid">
+        <article class="tc"><span class="tc-ico" data-glyph="shield"></span><h3>Developer ID signed</h3><p>The app and the disk image carry a Developer ID signature, so macOS can tell who built them and that nothing changed since.</p></article>
+        <article class="tc"><span class="tc-ico" data-glyph="check"></span><h3>Notarized by Apple</h3><p>Every release is submitted for notarization and the ticket is stapled, so Gatekeeper can check it even offline.</p></article>
+        <article class="tc"><span class="tc-ico" data-glyph="refresh"></span><h3>Signed updates</h3><p>Every release publishes a Sparkle-compatible appcast signed with an EdDSA key, so update checks can verify what they read.</p></article>
+        <article class="tc"><span class="tc-ico" data-glyph="docs"></span><h3>Built in the open</h3><p>Releases are published on GitHub with build-provenance attestations you can verify.</p></article>
+      </div>
+      <div class="note-row"><span data-glyph="trash" class="tc-ico sm"></span><p><b>Nothing is deleted outright.</b> Cleaned files go to the Trash. To undo, open the Trash in Finder and choose Put Back.</p></div>
+    </div>
+  </section>
+
+  <!-- 7 · PRICING -->
+  <section id="pricing" class="sec price-sec">
+    <div class="wrap">
+      <div class="sec-head center">
+        <h2>Scan for free. Pay when you clean.</h2>
+        <p class="lead sm">Every scan is free, with no limits, so you see exactly what SOS Mac would clean and how much space it frees. Unlock Pro when you want to clean it.</p>
+      </div>
+      <div class="price-grid">
+        <article class="plan" aria-labelledby="plan-free">
+          <h3 id="plan-free">Free</h3>
+          <p class="plan-price"><b>$0</b></p>
+          <p class="plan-note">Scan as often as you like</p>
+          <ul class="ticks">
+            <li><b>Run every scan,</b> with no limits.</li>
+            <li><b>See every item</b> a scan finds, with its size and location.</li>
+            <li><b>Cleaning needs Pro.</b></li>
+          </ul>
+          <a class="btn btn-ghost" href="#download">Download for Mac</a>
+        </article>
+        <article class="plan plan-main" aria-labelledby="plan-life">
+          <p class="plan-tag">Pay once</p>
+          <h3 id="plan-life">Pro Lifetime</h3>
+          <p class="plan-price"><b>$29.99</b><span>one-time</span></p>
+          <p class="plan-note">For up to 3 Macs</p>
+          <ul class="ticks">
+            <li><b>Clean what a scan finds,</b> in every tool.</li>
+            <li><b>One purchase,</b> no subscription.</li>
+            <li><b>Use it on up to 3 Macs.</b></li>
+            <li><b>30-day money-back guarantee.</b></li>
+          </ul>
+          <a class="btn btn-primary" href="#download"><span class="dl-ico" aria-hidden="true"></span>Start with a free scan</a>
+        </article>
+        <article class="plan" aria-labelledby="plan-year">
+          <h3 id="plan-year">Pro Yearly</h3>
+          <p class="plan-price"><b>$19.99</b><span>per year</span></p>
+          <p class="plan-note">Billed once a year</p>
+          <ul class="ticks">
+            <li><b>Clean what a scan finds,</b> in every tool.</li>
+            <li><b>Pay yearly</b> instead of up front.</li>
+            <li><b>30-day money-back guarantee.</b></li>
+          </ul>
+          <a class="btn btn-ghost" href="#download">Start with a free scan</a>
+        </article>
+      </div>
+      <p class="fine center-fine">Prices in USD, for the direct download from this site. The money-back guarantee covers purchases made here.</p>
+    </div>
+  </section>
+
+  <!-- 8 · DOWNLOAD -->
+  <section id="download" class="sec dl-sec">
+    <div class="wrap dl-grid">
+      <div class="dl-copy">
+        <img src="assets/app-icon.png" alt="SOS Mac app icon" width="104" height="104" class="dl-icon">
+        <h2>Download SOS Mac for Mac.</h2>
+        <p class="lead sm">Open the disk image and drag SOS Mac to Applications. The Updater tool checks the signed release feed and tells you when a new version is available.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="https://github.com/phuongddx/sos-mac/releases/latest"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+        </div>
+        <p class="fine">Using an Intel Mac? SOS Mac runs on Apple Silicon only. <a href="#faq-intel">Why</a></p>
+      </div>
+      <dl class="spec">
+        <div><dt>Version</dt><dd>0.1.0</dd></div>
+        <div><dt>Released</dt><dd><span class="ph" data-placeholder="date">Date · placeholder</span></dd></div>
+        <div><dt>Requires</dt><dd>macOS 14 Sonoma or later</dd></div>
+        <div><dt>Architecture</dt><dd>Apple Silicon (arm64)</dd></div>
+        <div><dt>Size</dt><dd><span class="ph" data-placeholder="size">— MB · placeholder</span></dd></div>
+        <div><dt>Price</dt><dd>Free to scan · Pro $29.99 once or $19.99/year</dd></div>
+        <div class="sha"><dt>SHA-256</dt><dd><code class="ph" data-placeholder="sha256">checksum · placeholder</code></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 9 · FAQ -->
+  <section id="faq" class="sec faq-sec">
+    <div class="wrap faq-grid">
+      <div class="sec-head faq-head"><img src="assets/app-icon.png" alt="" width="72" height="72" class="faq-icon"><h2>Before you download.</h2><p class="lead sm">Still unsure? Scanning is free, and the changelog lists every release and what changed.</p><div class="actions"><a class="btn btn-primary btn-lg" href="#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a></div></div>
+      <div class="faq">
+        <details open><summary>Will SOS Mac delete anything without asking?</summary><p>No. Every tool shows what it found first. Safe items are pre-selected, items that need a look are not, and everything you approve goes to the Trash.</p></details>
+        <details><summary>Is SOS Mac free?</summary><p>Scanning is free, with no limits: every tool shows what it found and how much space it takes. Cleaning needs Pro, either $29.99 once for up to 3 Macs or $19.99 a year. <a href="#pricing">See pricing</a></p></details>
+        <details><summary>What if Pro isn’t right for me?</summary><p>Pro bought from this site comes with a 30-day money-back guarantee. Contact <a href="support/">support</a> within 30 days of your purchase for a full refund.</p></details>
+        <details><summary>Is there a Mac App Store version?</summary><p>A Mac App Store version is in the works. It will be sold through Apple, and it leaves out tasks that need administrator rights, such as freeing up RAM, flushing DNS and cleaning system caches. Prices on this page are for the direct download.</p></details>
+        <details><summary>Is Protection an antivirus?</summary><p>It is a malware scan you start. It checks files against known signatures and lets you quarantine or restore them. It does not watch your Mac in real time.</p></details>
+        <details id="faq-intel"><summary>Which Macs does it run on?</summary><p>Macs with Apple Silicon running macOS 14 Sonoma or later. Intel Macs are not supported.</p></details>
+        <details><summary>Why does it ask for Full Disk Access?</summary><p>Some caches and duplicate files sit in folders macOS protects. Without access, SOS Mac skips them and tells you which ones. You can grant it in System Settings › Privacy &amp; Security.</p></details>
+        <details><summary>How do updates work?</summary><p>Every release is published on GitHub with a signed, Sparkle-compatible appcast. The Updater tool reads that feed when you check, and shows available updates. It never installs anything on its own.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><img src="assets/app-icon.png" alt="" width="26" height="26"><span>SOS Mac</span></a>
+    <nav aria-label="Footer"><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a><a href="https://github.com/phuongddx/sos-mac">GitHub</a><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
+  </div>
+  <div class="wrap"><p class="tm">Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries. SOS Mac is not affiliated with or endorsed by Apple Inc.</p></div>
+</footer>
+
+<script src="js/app-ui.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

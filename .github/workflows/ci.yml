@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    name: Validate and package site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Validate HTML
+        run: npx --yes html-validate@9.7.2 index.html privacy/index.html support/index.html
+
+      - name: Check internal links
+        run: node scripts/check-links.mjs
+
+      - name: Build site into _site
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir _site
+          cp -R index.html privacy support css js assets _site/
+          find _site -name .DS_Store -delete
+          test -f _site/index.html
+          test -f _site/privacy/index.html
+          test -f _site/support/index.html
+
+      - name: Upload site artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: _site
+          if-no-files-found: error

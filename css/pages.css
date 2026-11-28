@@ -1,0 +1,30 @@
+/* Shared styles for the privacy and support pages. Built on top of landing.css. */
+
+/* Subpages don't need full-viewport sections. */
+.page .sec{min-height:auto;display:block;padding:clamp(48px,6vh,88px) 0}
+.page .sec:first-of-type{padding-top:clamp(40px,5vh,64px)}
+
+/* Narrower reading column. */
+.page-head{margin-bottom:clamp(28px,3.5vh,44px)}
+.page-head h1{font-family:var(--display);font-size:clamp(34px,4.5vw,52px);font-weight:700;letter-spacing:-.02em;line-height:1.08}
+.page-head .lead{margin-top:18px}
+.updated{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:13px;color:var(--ink3)}
+
+.prose{max-width:72ch}
+.prose h2{font-family:var(--display);font-size:clamp(24px,2.4vw,30px);font-weight:700;letter-spacing:-.015em;margin-top:44px}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:18px;font-weight:650;margin-top:28px}
+.prose p{color:var(--ink2);font-size:16px;margin-top:14px;line-height:1.6}
+.prose p b,.prose li b{color:var(--ink);font-weight:600}
+.prose ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+.prose li{position:relative;padding-left:24px;color:var(--ink2);font-size:16px;line-height:1.55}
+.prose li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:2px;background:var(--indigo)}
+.prose a{color:var(--indigo-bright);font-weight:600}
+.prose a:hover{text-decoration:underline;text-underline-offset:3px}
+.prose code{font-family:var(--mono);font-size:13.5px;background:rgba(129,140,248,.12);border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:var(--ink)}
+
+/* Terms / summary card at the top of legal pages. */
+.page-note{display:flex;gap:16px;align-items:flex-start;margin-top:8px;padding:18px 22px;border-radius:var(--r-lg);border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.page-note svg{width:18px;height:18px;flex:none;color:var(--indigo);margin-top:3px}
+.page-note p{color:var(--ink2);font-size:15px;margin:0}
+.page-note b{color:var(--ink)}
