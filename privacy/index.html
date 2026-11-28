@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — SOS Mac</title>
+<meta name="description" content="SOS Mac works on your Mac. No analytics, no crash reports, no ads, no trackers. What the app reads, what stays local, and the few places a network request can happen.">
+<meta name="theme-color" content="#070A14">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../css/app-ui.css">
+<link rel="stylesheet" href="../css/landing.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="../" aria-label="SOS Mac home"><img src="../assets/app-icon.png" alt="" width="30" height="30"><span>SOS Mac</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="../index.html#features">Features</a><a href="../index.html#security">Security</a><a href="../index.html#download">Download</a><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a>
+    <a class="btn btn-primary" href="../index.html#download"><span class="dl-ico" aria-hidden="true"></span>Download for Mac</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sec">
+    <div class="wrap">
+      <div class="page-head">
+        <p class="kicker"><span class="dot"></span>Privacy</p>
+        <h1>SOS Mac keeps its work on your Mac.</h1>
+        <p class="lead sm">No analytics, no crash reports, no ads, no trackers — in the app or on this website. This page describes what the app actually does, based on its source code.</p>
+        <p class="updated">Last updated: <span class="ph" data-placeholder="date">Date · placeholder</span></p>
+      </div>
+      <div class="prose">
+        <div class="page-note"><span data-glyph="info" class="tc-ico sm"></span>
+          <p><b>The short version:</b> scans and their results never leave your Mac. The only network requests the app can make are update feeds you ask it to check. There is no account, no sign-in, and nothing to opt out of.</p>
+        </div>
+
+        <h2>What SOS Mac reads</h2>
+        <p>Each tool reads only what it needs to show you a review list before anything moves:</p>
+        <ul>
+          <li><b>Junk &amp; Cache, Duplicate Finder, Space Lens:</b> file and folder names, sizes and modification dates in the locations you scan. Duplicates are compared by content digest.</li>
+          <li><b>Uninstaller:</b> app bundles in /Applications and the preferences, caches, logs and support files they leave in your Library folders, found by bundle identifier.</li>
+          <li><b>Protection:</b> files in its six scan locations are hashed (SHA-256) and checked against bundled malware signatures and YARA rules. The scan runs offline.</li>
+          <li><b>Updater:</b> the names, versions and icons of installed apps, and the update-feed address an app itself declares in its bundle.</li>
+          <li><b>Performance and the menu-bar widget:</b> live CPU, memory, disk and thermal readings, refreshed every two seconds.</li>
+        </ul>
+        <p>Full Disk Access is optional. Without it, SOS Mac skips the folders macOS protects and tells you which locations it could not read.</p>
+
+        <h2>What stays on your Mac</h2>
+        <p>Scan results, review history and quarantine records are stored in the app's own data container on your Mac. There is no cloud sync and no backup of this data anywhere else.</p>
+
+        <h2>Network use</h2>
+        <p>The app contains no analytics, crash reporting or telemetry of any kind. A network request can only happen in these places:</p>
+        <ul>
+          <li><b>Updater, when you press Check:</b> it fetches the public update feed of each installed app that publishes one. Those requests go to the third-party addresses the apps themselves declare.</li>
+          <li><b>Protection:</b> no network requests in this release. The optional online lookups were removed from the interface, and the signature-update feed is not configured, so the scan is entirely offline.</li>
+          <li><b>Cloud Cleanup:</b> iCloud Drive is read from its local folder on your Mac. The Google Drive, Dropbox and OneDrive connectors are not enabled in this release, so no sign-in or API requests to them can happen.</li>
+        </ul>
+        <p>SOS Mac itself has no account system and never asks for your email inside the app.</p>
+
+        <h2>Deleting and quarantining</h2>
+        <ul>
+          <li><b>Local deletions always go to the Trash.</b> Every tool routes deletions through one shared cleaner that moves files to the Trash, so you can put them back from Finder.</li>
+          <li><b>Protection findings are quarantined, not deleted.</b> They move to an app-managed folder inside your Application Support, and Restore puts a file back where it was.</li>
+          <li><b>System paths handled by the privileged helper</b> move to a separate root-owned holding area, not to a shredder. The helper validates every path against a fixed allowlist before touching it.</li>
+        </ul>
+
+        <h2>Permissions and the privileged helper</h2>
+        <p>Performance actions such as freeing up memory or flushing the DNS cache use a small privileged helper that macOS installs with your administrator password. It accepts only those specific operations, and every request re-checks its input before acting. You can remove it like any background service when you uninstall the app.</p>
+
+        <h2>This website</h2>
+        <p>This site is static: it sets no cookies and loads no analytics or third-party tracking. It is hosted on GitHub Pages, which processes standard web-server request logs (such as IP address and browser) like any web host. The site has no account, comment or upload features.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about privacy: <span class="ph" data-placeholder="email">support@[PLACEHOLDER]</span>.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>If the app gains a feature that changes anything above, this page will be updated and dated before that release ships.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="../"><img src="../assets/app-icon.png" alt="" width="26" height="26"><span>SOS Mac</span></a>
+    <nav aria-label="Footer"><a href="https://github.com/phuongddx/sos-mac/releases">Changelog</a><a href="https://github.com/phuongddx/sos-mac">GitHub</a><a href="./">Privacy</a><a href="../support/">Support</a></nav>
+  </div>
+  <div class="wrap"><p class="tm">Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries. SOS Mac is not affiliated with or endorsed by Apple Inc.</p></div>
+</footer>
+
+<script src="../js/app-ui.js"></script>
+<script src="../js/landing.js"></script>
+</body>
+</html>
