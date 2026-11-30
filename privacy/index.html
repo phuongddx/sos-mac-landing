@@ -35,13 +35,23 @@
       <div class="page-head">
         <p class="kicker"><span class="dot"></span>Privacy</p>
         <h1>SOS Mac keeps its work on your Mac.</h1>
-        <p class="lead sm">No analytics, no crash reports, no ads, no trackers — in the app or on this website. This page describes what the app actually does, based on its source code.</p>
-        <p class="updated">Last updated: <span class="ph" data-placeholder="date">Date · placeholder</span></p>
+        <p class="lead sm">No analytics, no crash reports, no ads, no trackers — in the app or on this website. This page describes what the app actually does, based on its source code. It covers both the Mac App Store version and the direct download.</p>
+        <p class="updated">Last updated: November 30, 2026</p>
       </div>
       <div class="prose">
         <div class="page-note"><span data-glyph="info" class="tc-ico sm"></span>
           <p><b>The short version:</b> scans and their results never leave your Mac. The only network requests the app can make are update feeds you ask it to check. There is no account, no sign-in, and nothing to opt out of.</p>
         </div>
+
+        <h2>Mac App Store version</h2>
+        <p>The version sold on the Mac App Store runs in Apple's App Sandbox and does less than the direct download:</p>
+        <ul>
+          <li><b>Folder access is yours to grant.</b> It can only read the folders you pick in the standard macOS open panel, and it remembers that choice on your Mac. It does not use Full Disk Access.</li>
+          <li><b>Cleaning stays in your user Library.</b> Junk cleaning is limited to caches and logs in your own Library folder, and every deletion still goes to the Trash.</li>
+          <li><b>No privileged helper.</b> Free up memory, Flush DNS, system caches and Cloud Cleanup are not part of the App Store version.</li>
+          <li><b>Purchases go through Apple.</b> SOS Mac Pro is bought with In-App Purchase. Apple handles the payment; the app only learns whether Pro is active and never sees your payment details or Apple ID.</li>
+        </ul>
+        <p>The sections below describe the direct download. Anything they mention that is missing from the list above does not apply to the App Store version.</p>
 
         <h2>What SOS Mac reads</h2>
         <p>Each tool reads only what it needs to show you a review list before anything moves:</p>
@@ -80,7 +90,7 @@
         <p>This site is static: it sets no cookies and loads no analytics or third-party tracking. It is hosted on GitHub Pages, which processes standard web-server request logs (such as IP address and browser) like any web host. The site has no account, comment or upload features.</p>
 
         <h2>Contact</h2>
-        <p>Questions about privacy: <span class="ph" data-placeholder="email">support@[PLACEHOLDER]</span>.</p>
+        <p>Questions about privacy: <a href="mailto:phuongddx.dev@gmail.com">phuongddx.dev@gmail.com</a>.</p>
 
         <h2>Changes to this policy</h2>
         <p>If the app gains a feature that changes anything above, this page will be updated and dated before that release ships.</p>
